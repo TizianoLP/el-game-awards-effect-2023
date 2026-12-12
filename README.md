@@ -204,7 +204,7 @@ Es la idea de que gran parte de la audiencia ya conoce a los juegos participante
 
 **APA (7.ª edición):**
 
-> Leccadito Puente, T. F. (2026). *El Game Awards Effect: Cuasiexperimento para la edición 2023* [Short paper]. GitHub. https://github.com/USUARIO/REPOSITORIO
+> Leccadito Puente, T. F. (2026). *El Game Awards Effect: Cuasiexperimento para la edición 2023* [Short paper]. GitHub. https://github.com/TizianoLP/el-game-awards-effect-2023
 
 **BibTeX:**
 

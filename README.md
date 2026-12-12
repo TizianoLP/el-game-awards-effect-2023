@@ -1,5 +1,3 @@
-# el-game-awards-effect-2023
-
 # El Game Awards Effect: Cuasiexperimento para la edición 2023
 
 Tiziano Francisco Leccadito Puente, diciembre 2026
@@ -217,7 +215,7 @@ Es la idea de que gran parte de la audiencia ya conoce a los juegos participante
   year         = {2026},
   month        = {12},
   howpublished = {GitHub},
-  url          = {https://github.com/USUARIO/REPOSITORIO},
+  url          = {https://github.com/TizianoLP/el-game-awards-effect-2023},
   note         = {Short paper. Difference-in-differences quasi-experiment on Steam player counts}
 }
 ```
